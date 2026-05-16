@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="fondo_cursos">#4F4DF0</color>
+    <color name="card_fondo">#FFFFFF</color>
+    <color name="texto_principal">#1E1E1E</color>
+    <color name="texto_secundario">#6B6B6B</color>
+    <color name="acento">#6A7FDB</color>
+    <color name="estado_completado">#2E7D32</color>
+
+    <color name="estado_ok">#2E7D32</color>
+    <color name="estado_pendiente">#B0BEC5</color>
+</resources>

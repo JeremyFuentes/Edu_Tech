@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:padding="16dp"
+    android:background="?android:attr/colorBackground">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Imagen de portada -->
+        <ImageView
+            android:id="@+id/imgPortadaCurso"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_card_blanca"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/tvTituloCurso"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Docente -->
+        <TextView
+            android:id="@+id/tvDocente"
+            android:textSize="16sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:layout_marginBottom="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Calificación -->
+        <RatingBar
+            android:id="@+id/ratingBar"
+            style="?android:attr/ratingBarStyleSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:stepSize="0.5"
+            android:isIndicator="true" />
+
+        <!-- Descripción -->
+        <TextView
+            android:id="@+id/tvDescripcionCurso"
+            android:text="Descripción del curso..."
+            android:textSize="15sp"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Botón de inscripción -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnInscribirme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Inscribirme"
+            android:textAllCaps="false"
+            app:cornerRadius="12dp"
+            app:backgroundTint="?attr/colorPrimary"
+            android:textColor="?attr/colorOnPrimary"
+            app:rippleColor="?attr/colorPrimaryContainer" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnIrAlCurso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ir al curso"
+            android:textAllCaps="false"
+            android:visibility="gone"
+            app:cornerRadius="12dp"
+            app:backgroundTint="?attr/colorSecondaryContainer"
+            android:textColor="?attr/colorOnSecondaryContainer"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

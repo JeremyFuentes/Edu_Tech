@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layoutPanelDocente"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="?android:attr/colorBackground"
+    tools:context=".Fragmentos.FragmentPanelDocente">
+
+    <TextView
+        android:text="Panel Docente"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNuevoCurso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="➕ Crear nuevo curso"
+        app:cornerRadius="12dp"
+        app:backgroundTint="?attr/colorPrimary"
+        android:textColor="?attr/colorOnPrimary"
+        android:layout_marginBottom="16dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNuevaLeccion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📘 Agregar nueva lección"
+        app:cornerRadius="12dp"
+        app:backgroundTint="?attr/colorSecondaryContainer"
+        android:textColor="?attr/colorOnSecondaryContainer" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEditarCurso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🖊️ Editar curso"
+        app:cornerRadius="12dp"
+        app:backgroundTint="?attr/colorSurfaceVariant"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:layout_marginTop="16dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEditarLeccion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🖊️ Editar lección"
+        app:cornerRadius="12dp"
+        app:backgroundTint="?attr/colorSurfaceVariant"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

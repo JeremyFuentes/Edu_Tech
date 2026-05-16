@@ -1,0 +1,79 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground">
+
+    <!-- 🧠 Seleccionar curso -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/layoutCurso"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Seleccionar curso"
+        app:endIconMode="dropdown_menu">
+
+        <AutoCompleteTextView
+            android:id="@+id/autoCurso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:clickable="true"
+            android:cursorVisible="false"
+            android:paddingVertical="12dp"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="16sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- 📚 Seleccionar lección -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/layoutLeccion"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Seleccionar lección"
+        app:endIconMode="dropdown_menu"
+        android:layout_marginTop="16dp">
+
+        <AutoCompleteTextView
+            android:id="@+id/autoLeccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:clickable="true"
+            android:cursorVisible="false"
+            android:paddingVertical="12dp"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="16sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Botón editar -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEditarLeccion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Editar lección"
+        android:textColor="?attr/colorOnPrimary"
+        app:cornerRadius="12dp"
+        app:backgroundTint="?attr/colorPrimary"
+        android:layout_marginTop="20dp" />
+
+    <!-- Botón cancelar -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCancelarLeccion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cancelar"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        app:cornerRadius="12dp"
+        app:backgroundTint="?attr/colorSurfaceVariant"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

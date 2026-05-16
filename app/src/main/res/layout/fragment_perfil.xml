@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="15dp"
+    tools:context=".Fragmentos.FragmentPerfil">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Imagen de perfil -->
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/iv_perfil"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/circle" />
+
+        <!-- Nombres -->
+        <TextView
+            android:id="@+id/txt_nombres"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/iv_perfil"
+            android:layout_marginTop="25dp"
+            android:text="@string/txt_nombres"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_nombres"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/iv_perfil"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="25dp"
+            android:layout_toEndOf="@id/txt_nombres"
+            android:gravity="end"
+            android:text="@string/tv_nombres" />
+
+        <!-- Email -->
+        <TextView
+            android:id="@+id/txt_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_nombres"
+            android:layout_marginTop="20dp"
+            android:text="@string/txt_email"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/tv_nombres"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_toEndOf="@id/txt_email"
+            android:gravity="end"
+            android:text="@string/tv_email" />
+
+        <!-- Proveedor -->
+        <TextView
+            android:id="@+id/txt_proveedor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_email"
+            android:layout_marginTop="20dp"
+            android:text="@string/txt_proveedor"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_proveedor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/tv_email"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_toEndOf="@id/txt_proveedor"
+            android:gravity="end"
+            android:text="@string/tv_proveedor" />
+
+        <!-- Tiempo de registro -->
+        <TextView
+            android:id="@+id/txt_t_registro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_proveedor"
+            android:layout_marginTop="20dp"
+            android:text="@string/txt_t_registro"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_t_registro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/tv_proveedor"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_toEndOf="@id/txt_t_registro"
+            android:gravity="end"
+            android:text="@string/tv_t_registro" />
+
+        <!-- Botón Editar Información -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEditarInformacion"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_t_registro"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="30dp"
+            android:text="Editar información"
+            android:textAllCaps="false"
+            android:textColor="?attr/colorOnPrimary"
+            app:backgroundTint="?attr/colorPrimary"
+            app:cornerRadius="12dp" />
+
+        <!-- Tema -->
+        <TextView
+            android:id="@+id/txtTema"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/btnEditarInformacion"
+            android:layout_marginTop="30dp"
+            android:text="Tema de la aplicación:"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgTema"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtTema"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbTemaSistema"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Usar tema del sistema" />
+
+            <RadioButton
+                android:id="@+id/rbTemaClaro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tema claro" />
+
+            <RadioButton
+                android:id="@+id/rbTemaOscuro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tema oscuro" />
+
+        </RadioGroup>
+
+        <!-- Vincular Google -->
+        <TextView
+            android:id="@+id/txtVincularGoogle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/rgTema"
+            android:layout_marginTop="25dp"
+            android:text="Cuenta de Google:"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVincularGoogle"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtVincularGoogle"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="12dp"
+            android:text="Vincular cuenta de Google"
+            android:textAllCaps="false"
+            android:textColor="?attr/colorOnPrimary"
+            app:backgroundTint="?attr/colorPrimary"
+            app:cornerRadius="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMisDiplomas"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/btnVincularGoogle"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="15dp"
+            android:text="Mis diplomas"
+            android:textAllCaps="false"
+            android:textColor="?attr/colorOnPrimary"
+            app:backgroundTint="?attr/colorPrimary"
+            app:cornerRadius="12dp" />
+
+        <!-- Botón Cerrar Sesión -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_Cerrar_Sesion"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/btnMisDiplomas"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="30dp"
+            android:text="@string/btn_Cerrar_Sesion"
+            android:textAllCaps="true"
+            app:cornerRadius="12dp" />
+
+    </RelativeLayout>
+
+</ScrollView>

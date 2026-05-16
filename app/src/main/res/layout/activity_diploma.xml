@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/txtTituloDiploma"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Diploma del curso"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="10dp" />
+
+    <com.github.barteksc.pdfviewer.PDFView
+        android:id="@+id/pdfDiploma"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDescargarDiploma"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Descargar / compartir diploma"
+        android:textAllCaps="false"
+        app:cornerRadius="12dp"
+        android:layout_marginTop="10dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRegresar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Regresar"
+        android:textAllCaps="false"
+        app:cornerRadius="12dp"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

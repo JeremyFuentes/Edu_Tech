@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        tools:ignore="WebViewLayout">
+
+        <!-- 🏷️ Título -->
+        <TextView
+            android:id="@+id/tvTituloLeccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Título de la lección"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 🕓 Fecha y duración -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="start"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:id="@+id/tvFechaCreacion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Creado el: 01/01/2025"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="start"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvDuracion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Duración: 15 min"
+            android:textColor="?android:attr/textColorSecondary"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+        <!-- 📘 Introducción -->
+        <TextView
+            android:id="@+id/tvIntroduccionTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Introducción"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvIntroduccionLeccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Texto introductorio..."
+            android:textColor="?android:attr/textColorSecondary"
+            android:textSize="15sp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- 📑 Contenido -->
+        <TextView
+            android:id="@+id/tvContenidoTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contenido"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvContenidoLeccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Texto del contenido detallado..."
+            android:textColor="?android:attr/textColorSecondary"
+            android:textSize="15sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 🖼️ Imagen de apoyo -->
+        <ImageView
+            android:id="@+id/imgApoyo"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_card_blanca"
+            android:layout_marginBottom="12dp"
+            tools:ignore="ContentDescription" />
+
+        <com.github.barteksc.pdfviewer.PDFView
+            android:id="@+id/pdfView"
+            android:layout_width="match_parent"
+            android:layout_height="620dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone" />
+
+        <!-- 📄 PDF adjunto -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAbrirPdf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ver material PDF"
+            android:textAllCaps="false"
+            app:icon="@drawable/ic_pdf"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:cornerRadius="12dp"
+            app:backgroundTint="?attr/colorSurfaceVariant"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 🎬 Reproductor de YouTube -->
+        <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+            android:id="@+id/youtubePlayerView"
+            android:layout_width="match_parent"
+            android:layout_height="210dp"
+            android:layout_marginBottom="16dp"
+            app:autoPlay="false" />
+
+        <!-- 🔗 Botones de acción -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="8dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAbrirYouTube"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ver en YouTube"
+                android:textAllCaps="false"
+                app:icon="@drawable/ic_youtube"
+                app:iconGravity="textStart"
+                app:iconPadding="8dp"
+                app:cornerRadius="12dp"
+                app:backgroundTint="?attr/colorPrimary"
+                android:textColor="?attr/colorOnPrimary"
+                android:layout_marginBottom="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMarcarRealizada"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Marcar como realizada"
+                android:textAllCaps="false"
+                app:cornerRadius="12dp"
+                app:backgroundTint="?attr/colorSecondaryContainer"
+                android:textColor="?attr/colorOnSecondaryContainer" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

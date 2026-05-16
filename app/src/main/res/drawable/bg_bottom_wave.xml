@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1080dp"
+    android:height="240dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="240">
+
+    <!-- Capa base (morado) -->
+    <path
+        android:fillColor="#7A5FFF"
+        android:fillAlpha="1"
+        android:pathData="M1080,240 L1080,60
+                          C900,110 740,160 560,140
+                          C360,120 190,160 0,240
+                          L1080,240 Z" />
+
+    <!-- Intermedio (azul) -->
+    <path
+        android:fillColor="#3A7BD5"
+        android:fillAlpha="0.9"
+        android:pathData="M1080,240 L1080,105
+                          C900,145 740,175 560,160
+                          C360,145 220,175 40,240
+                          L1080,240 Z" />
+
+    <!-- Luz (celeste) -->
+    <path
+        android:fillColor="#00B4DB"
+        android:fillAlpha="0.6"
+        android:pathData="M1080,240 L1080,150
+                          C900,175 740,190 560,180
+                          C360,170 260,190 120,240
+                          L1080,240 Z" />
+</vector>

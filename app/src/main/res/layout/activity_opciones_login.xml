@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    tools:context=".OpcionesLoginActivity">
+
+    <!-- Curva superior izquierda (onda) -->
+    <ImageView
+        android:id="@+id/curvaSuperior"
+        android:layout_width="0dp"
+        android:layout_height="200dp"
+        android:src="@drawable/bg_top_wave"
+        android:scaleType="fitXY"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Curva inferior derecha (onda) -->
+    <ImageView
+        android:id="@+id/curvaInferior"
+        android:layout_width="0dp"
+        android:layout_height="220dp"
+        android:src="@drawable/bg_bottom_wave"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:src="@drawable/logoedutechsinfondo"
+        android:contentDescription="@string/app_name"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="150dp" />
+
+    <!-- Texto de bienvenida -->
+    <TextView
+        android:id="@+id/tvBienvenida"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido a EduTech"
+        android:textColor="#3A7BD5"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/imgLogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp" />
+
+    <!-- Botón principal: Google -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opcionGoogle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="48dp"
+        android:layout_marginTop="50dp"
+        android:text="Continuar con Google"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        app:cornerRadius="50dp"
+        app:icon="@drawable/logogoole"
+        app:iconGravity="textStart"
+        app:iconPadding="12dp"
+        app:backgroundTint="#3A7BD5"
+        app:rippleColor="#663A7BD5"
+        app:layout_constraintTop_toBottomOf="@id/tvBienvenida"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Botón secundario: email -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opcionEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="48dp"
+        android:layout_marginTop="16dp"
+        android:text="Iniciar con correo"
+        android:textAllCaps="false"
+        android:textColor="#3A7BD5"
+        app:cornerRadius="50dp"
+        app:strokeWidth="2dp"
+        app:strokeColor="#3A7BD5"
+        app:backgroundTint="@android:color/transparent"
+        app:rippleColor="#1A3A7BD5"
+        app:layout_constraintTop_toBottomOf="@id/opcionGoogle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

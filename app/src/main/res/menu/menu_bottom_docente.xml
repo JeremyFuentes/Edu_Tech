@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_cursos"
+        android:title="@string/item_usuarios"
+        android:icon="@drawable/cursos"/>
+
+    <item
+        android:id="@+id/nav_mis_cursos"
+        android:title="@string/item_chats"
+        android:icon="@drawable/mis_cursos"/>
+    <item
+        android:id="@+id/item_admin"
+        android:title="Agregar"
+        android:icon="@drawable/ic_add_circle" />
+    <item
+        android:id="@+id/nav_perfil"
+        android:title="@string/item_perfil"
+        android:icon="@drawable/ic_perfil"/>
+
+
+</menu>
